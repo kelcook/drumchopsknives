@@ -3,12 +3,30 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Drumchops Knives | Coming Fall 2027</title>
-    <meta name="description" content="Drumchops Knives. Coming Fall 2027." />
+    <title>Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027</title>
+    <meta
+      name="description"
+      content="Drumchops Knives makes drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027."
+    />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="Drumchops Knives | Coming Fall 2027" />
-    <meta property="og:description" content="Drumchops Knives. Coming Fall 2027." />
+    <link rel="canonical" href="https://drumchopsknives.com/" />
+
+    <meta property="og:title" content="Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027" />
+    <meta
+      property="og:description"
+      content="Drumchops Knives makes drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027."
+    />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://drumchopsknives.com/" />
+    <meta property="og:site_name" content="Drumchops Knives" />
+
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027" />
+    <meta
+      name="twitter:description"
+      content="Drumchops Knives makes drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027."
+    />
+
     <meta name="theme-color" content="#000000" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -16,6 +34,55 @@
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500&display=swap"
       rel="stylesheet"
     />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://drumchopsknives.com/#organization",
+            "name": "Drumchops Knives",
+            "url": "https://drumchopsknives.com/",
+            "description": "Drumstick-shaped kitchen knives for drummers, music lovers, and home cooks.",
+            "sameAs": [
+              "https://www.instagram.com/drumchopsknives/",
+              "https://www.tiktok.com/@drumchopsknives"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://drumchopsknives.com/#website",
+            "name": "Drumchops Knives",
+            "url": "https://drumchopsknives.com/",
+            "description": "Official site for Drumchops Knives, drumstick-shaped kitchen knives launching fall 2027.",
+            "publisher": {
+              "@id": "https://drumchopsknives.com/#organization"
+            },
+            "inLanguage": "en"
+          },
+          {
+            "@type": "Product",
+            "@id": "https://drumchopsknives.com/#product",
+            "name": "Drumchops Knives",
+            "alternateName": [
+              "drumstick knives",
+              "drumstick kitchen knives",
+              "kitchen knives shaped like drumsticks"
+            ],
+            "description": "Drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027.",
+            "brand": {
+              "@type": "Brand",
+              "name": "Drumchops Knives"
+            },
+            "category": "Kitchen Knives",
+            "url": "https://drumchopsknives.com/",
+            "manufacturer": {
+              "@id": "https://drumchopsknives.com/#organization"
+            }
+          }
+        ]
+      }
+    </script>
     <style>
       :root {
         --bg: #000000;
@@ -79,14 +146,36 @@
         animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
       }
 
-      .subhead {
-        margin-top: 1.15rem;
+      .tagline {
+        margin-top: 1rem;
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 500;
+        font-size: clamp(1.35rem, 4vw, 1.85rem);
+        line-height: 1.25;
+        letter-spacing: 0.01em;
+        font-style: italic;
+        color: var(--text);
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 220ms both;
+      }
+
+      .launch {
+        margin-top: 1.25rem;
         font-size: clamp(0.95rem, 2.6vw, 1.125rem);
         font-weight: 500;
         letter-spacing: 0.18em;
         text-transform: uppercase;
         color: var(--tan);
-        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 280ms both;
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 340ms both;
+      }
+
+      .caption {
+        margin-top: 2.25rem;
+        font-size: clamp(0.8rem, 2.1vw, 0.9rem);
+        font-weight: 400;
+        line-height: 1.5;
+        letter-spacing: 0.01em;
+        color: var(--text-muted);
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 460ms both;
       }
 
       @keyframes rise {
@@ -114,7 +203,9 @@
       @media (prefers-reduced-motion: reduce) {
         .mark,
         h1,
-        .subhead {
+        .tagline,
+        .launch,
+        .caption {
           animation: none;
         }
       }
@@ -124,7 +215,11 @@
     <main class="stage">
       <span class="mark" aria-hidden="true"></span>
       <h1>Drumchops Knives</h1>
-      <p class="subhead">Coming Fall 2027</p>
+      <p class="tagline">Do you have the chops?</p>
+      <p class="launch">Coming fall 2027</p>
+      <p class="caption">
+        Drumstick-shaped kitchen knives for drummers, music lovers, and home cooks.
+      </p>
     </main>
   </body>
 </html>
