@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Drumchops Knives | Coming Fall 2027</title>
+    <meta name="description" content="Drumchops Knives. Coming Fall 2027." />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Drumchops Knives | Coming Fall 2027" />
+    <meta property="og:description" content="Drumchops Knives. Coming Fall 2027." />
+    <meta property="og:type" content="website" />
+    <meta name="theme-color" content="#141414" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --bg: #141414;
+        --bg-lift: #1c1c1c;
+        --text: #f7f3ec;
+        --tan: #d4a373;
+        --crimson: #c8232c;
+        --text-muted: rgba(247, 243, 236, 0.72);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html,
+      body {
+        height: 100%;
+      }
+
+      body {
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        color: var(--text);
+        font-family: "Manrope", sans-serif;
+        background:
+          radial-gradient(ellipse 80% 55% at 50% 0%, rgba(212, 163, 115, 0.08), transparent 55%),
+          radial-gradient(ellipse 60% 45% at 50% 100%, rgba(200, 35, 44, 0.06), transparent 50%),
+          linear-gradient(180deg, var(--bg-lift) 0%, var(--bg) 48%, #101010 100%);
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      .stage {
+        width: min(92vw, 40rem);
+        padding: clamp(2rem, 6vw, 3.5rem) 1.25rem;
+        text-align: center;
+      }
+
+      .mark {
+        display: block;
+        width: 2.5rem;
+        height: 1px;
+        margin: 0 auto 1.75rem;
+        background: linear-gradient(90deg, transparent, var(--crimson), var(--tan), transparent);
+        transform-origin: center;
+        animation: reveal-line 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+      }
+
+      h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-weight: 600;
+        font-size: clamp(2.75rem, 9vw, 4.75rem);
+        line-height: 1.05;
+        letter-spacing: 0.02em;
+        color: var(--text);
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+      }
+
+      .subhead {
+        margin-top: 1.15rem;
+        font-size: clamp(0.95rem, 2.6vw, 1.125rem);
+        font-weight: 500;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        color: var(--tan);
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 280ms both;
+      }
+
+      @keyframes rise {
+        from {
+          opacity: 0;
+          transform: translateY(0.7rem);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes reveal-line {
+        from {
+          opacity: 0;
+          transform: scaleX(0.4);
+        }
+        to {
+          opacity: 1;
+          transform: scaleX(1);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .mark,
+        h1,
+        .subhead {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="stage">
+      <span class="mark" aria-hidden="true"></span>
+      <h1>Drumchops Knives</h1>
+      <p class="subhead">Coming Fall 2027</p>
+    </main>
+  </body>
+</html>
