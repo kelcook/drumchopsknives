@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-TX4NPSQF');</script>
+    <!-- End Google Tag Manager -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027</title>
@@ -561,6 +568,10 @@
     </style>
   </head>
   <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-TX4NPSQF"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <main class="stage">
       <span class="mark" aria-hidden="true"></span>
       <h1>Drumchops Knives</h1>
@@ -740,6 +751,8 @@
         var params = new URLSearchParams(window.location.search);
         if (params.get('confirmed') === '1') {
           showCard(confirmedCard);
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({ event: 'waitlist_confirmed' });
           if (window.history && window.history.replaceState) {
             window.history.replaceState({}, '', window.location.pathname);
           }
@@ -794,6 +807,8 @@
             .then(function (result) {
               if (result.ok && result.data && result.data.success) {
                 showCard(thanksCard);
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({ event: 'waitlist_signup' });
                 return;
               }
               throw new Error('submit_failed');
