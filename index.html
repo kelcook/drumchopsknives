@@ -31,7 +31,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
     <script type="application/ld+json">
@@ -90,7 +90,11 @@
         --text: #f7f3ec;
         --tan: #d4a373;
         --crimson: #c8232c;
+        --crimson-deep: #a51c24;
         --text-muted: rgba(247, 243, 236, 0.72);
+        --field-bg: #0d0d0d;
+        --field-border: rgba(247, 243, 236, 0.18);
+        --field-border-focus: rgba(212, 163, 115, 0.7);
       }
 
       *,
@@ -168,6 +172,186 @@
         animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 340ms both;
       }
 
+      .signup {
+        margin-top: 2rem;
+        width: 100%;
+        max-width: 28rem;
+        margin-inline: auto;
+        text-align: left;
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 420ms both;
+      }
+
+      .signup__prompt {
+        display: block;
+        margin-bottom: 0.75rem;
+        font-size: clamp(0.85rem, 2.2vw, 0.95rem);
+        font-weight: 500;
+        letter-spacing: 0.04em;
+        color: var(--text-muted);
+        text-align: center;
+      }
+
+      .sib-form-message-panel {
+        display: none;
+        margin-bottom: 0.85rem;
+        padding: 0.75rem 0.9rem;
+        border: 1px solid transparent;
+        border-radius: 2px;
+        font-size: 0.875rem;
+        line-height: 1.4;
+      }
+
+      .sib-form-message-panel__text {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.55rem;
+      }
+
+      .sib-notification__icon {
+        flex: 0 0 auto;
+        width: 1.05rem;
+        height: 1.05rem;
+        margin-top: 0.1rem;
+        fill: currentColor;
+      }
+
+      #error-message {
+        color: #f3c1c4;
+        background: rgba(200, 35, 44, 0.14);
+        border-color: rgba(200, 35, 44, 0.45);
+      }
+
+      #success-message {
+        color: #d9e8d4;
+        background: rgba(212, 163, 115, 0.12);
+        border-color: rgba(212, 163, 115, 0.4);
+      }
+
+      .signup__row {
+        display: flex;
+        gap: 0.6rem;
+        align-items: stretch;
+      }
+
+      .sib-input {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+
+      .form__entry {
+        width: 100%;
+      }
+
+      .entry__field {
+        width: 100%;
+      }
+
+      #EMAIL {
+        width: 100%;
+        height: 2.85rem;
+        padding: 0 0.95rem;
+        border: 1px solid var(--field-border);
+        border-radius: 2px;
+        background: var(--field-bg);
+        color: var(--text);
+        font-family: inherit;
+        font-size: 0.95rem;
+        font-weight: 400;
+        letter-spacing: 0.01em;
+        outline: none;
+        transition: border-color 180ms ease, box-shadow 180ms ease;
+      }
+
+      #EMAIL::placeholder {
+        color: rgba(247, 243, 236, 0.38);
+      }
+
+      #EMAIL:hover {
+        border-color: rgba(247, 243, 236, 0.3);
+      }
+
+      #EMAIL:focus {
+        border-color: var(--field-border-focus);
+        box-shadow: 0 0 0 1px rgba(212, 163, 115, 0.25);
+      }
+
+      .entry__error {
+        display: none;
+        margin-top: 0.45rem;
+        font-size: 0.8rem;
+        line-height: 1.35;
+        color: #f3c1c4;
+      }
+
+      .sib-form-block--submit {
+        flex: 0 0 auto;
+      }
+
+      .sib-form-block__button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.45rem;
+        height: 2.85rem;
+        padding: 0 1.15rem;
+        border: 0;
+        border-radius: 2px;
+        background: var(--crimson);
+        color: var(--text);
+        font-family: inherit;
+        font-size: 0.875rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        white-space: nowrap;
+        cursor: pointer;
+        transition: background-color 180ms ease, transform 180ms ease;
+      }
+
+      .sib-form-block__button:hover {
+        background: var(--crimson-deep);
+      }
+
+      .sib-form-block__button:focus-visible {
+        outline: 2px solid var(--tan);
+        outline-offset: 2px;
+      }
+
+      .sib-form-block__button:active {
+        transform: translateY(1px);
+      }
+
+      .sib-form-block__button-disabled,
+      .sib-form-block__button:disabled {
+        opacity: 0.72;
+        cursor: wait;
+      }
+
+      .progress-indicator__icon {
+        width: 0.95rem;
+        height: 0.95rem;
+        fill: currentColor;
+        animation: spin 900ms linear infinite;
+      }
+
+      .sib-hide-loader-icon {
+        display: none !important;
+      }
+
+      .input--hidden {
+        position: absolute !important;
+        left: -10000px !important;
+        top: auto !important;
+        width: 1px !important;
+        height: 1px !important;
+        overflow: hidden !important;
+        clip: rect(0, 0, 0, 0) !important;
+        white-space: nowrap !important;
+        border: 0 !important;
+        padding: 0 !important;
+        margin: 0 !important;
+      }
+
       .caption {
         margin-top: 2.25rem;
         font-size: clamp(0.8rem, 2.1vw, 0.9rem);
@@ -175,7 +359,7 @@
         line-height: 1.5;
         letter-spacing: 0.01em;
         color: var(--text-muted);
-        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 460ms both;
+        animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) 520ms both;
       }
 
       @keyframes rise {
@@ -200,13 +384,38 @@
         }
       }
 
+      @keyframes spin {
+        to {
+          transform: rotate(360deg);
+        }
+      }
+
+      @media (max-width: 560px) {
+        .signup__row {
+          flex-direction: column;
+        }
+
+        .sib-form-block__button {
+          width: 100%;
+        }
+      }
+
       @media (prefers-reduced-motion: reduce) {
         .mark,
         h1,
         .tagline,
         .launch,
+        .signup,
         .caption {
           animation: none;
+        }
+
+        .progress-indicator__icon {
+          animation: none;
+        }
+
+        .sib-form-block__button {
+          transition: none;
         }
       }
     </style>
@@ -217,9 +426,121 @@
       <h1>Drumchops Knives</h1>
       <p class="tagline">Do you have the chops?</p>
       <p class="launch">Coming fall 2027</p>
+
+      <section class="signup" aria-label="Launch notification signup">
+        <div class="sib-form">
+          <div id="sib-form-container" class="sib-form-container">
+            <div
+              id="error-message"
+              role="alert"
+              aria-atomic="true"
+              class="sib-form-message-panel"
+            >
+              <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
+                <svg viewBox="0 0 512 512" class="sib-icon sib-notification__icon" aria-hidden="true" focusable="false">
+                  <path d="M256 40c118.621 0 216 96.075 216 216 0 119.291-96.61 216-216 216-119.244 0-216-96.562-216-216 0-119.203 96.602-216 216-216m0-32C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm-11.49 120h22.979c6.823 0 12.274 5.682 11.99 12.5l-7 168c-.268 6.428-5.556 11.5-11.99 11.5h-8.979c-6.433 0-11.722-5.073-11.99-11.5l-7-168c-.283-6.818 5.167-12.5 11.99-12.5zM256 340c-15.464 0-28 12.536-28 28s12.536 28 28 28 28-12.536 28-28-12.536-28-28-28z" />
+                </svg>
+                <span class="sib-form-message-panel__inner-text">
+                  Something went wrong. Please try again.
+                </span>
+              </div>
+            </div>
+
+            <div
+              id="success-message"
+              role="status"
+              aria-atomic="true"
+              class="sib-form-message-panel"
+            >
+              <div class="sib-form-message-panel__text sib-form-message-panel__text--center">
+                <svg viewBox="0 0 512 512" class="sib-icon sib-notification__icon" aria-hidden="true" focusable="false">
+                  <path d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 464c-118.664 0-216-96.055-216-216 0-118.663 96.055-216 216-216 118.664 0 216 96.055 216 216 0 118.663-96.055 216-216 216zm141.63-274.961L217.15 376.071c-4.705 4.667-12.303 4.637-16.97-.068l-85.878-86.572c-4.667-4.705-4.637-12.303.068-16.97l8.52-8.451c4.705-4.667 12.303-4.637 16.97.068l68.976 69.533 163.441-162.13c4.705-4.667 12.303-4.637 16.97.068l8.451 8.52c4.668 4.705 4.637 12.303-.068 16.97z" />
+                </svg>
+                <span class="sib-form-message-panel__inner-text">
+                  You're on the list! Check your inbox to confirm your email.
+                </span>
+              </div>
+            </div>
+
+            <form
+              id="sib-form"
+              method="POST"
+              action="https://29fe8975.sibforms.com/serve/MUIFAMZNJhZQ_l6NOIee3XNYDp1t360iqY4Au_YMExYUP1ZlszKwBf2KLY0VtIV5iWehgOA1EYaLITxH7pCpTe1eg7jR-iJh8Pmye19dHbHq9VahLSdSC_l8HANaAHpXnYuymBIYsux5Uml5BH085YVGSNz3sbl3NVztfaVD0XfBNGUyiE0lFeBK0hsqNsISYeeAbuKMDNrR4ciHoQ=="
+              data-type="subscription"
+            >
+              <label class="signup__prompt" for="EMAIL">Get notified when we launch</label>
+
+              <div class="signup__row">
+                <div class="sib-input sib-form-block">
+                  <div class="form__entry entry_block">
+                    <div class="form__label-row">
+                      <div class="entry__field">
+                        <input
+                          class="input"
+                          type="text"
+                          id="EMAIL"
+                          name="EMAIL"
+                          autocomplete="email"
+                          placeholder="Email address"
+                          data-required="true"
+                          required
+                        />
+                      </div>
+                    </div>
+                    <label class="entry__error entry__error--primary"></label>
+                  </div>
+                </div>
+
+                <div class="sib-form-block sib-form-block--submit">
+                  <button
+                    class="sib-form-block__button sib-form-block__button-with-loader"
+                    form="sib-form"
+                    type="submit"
+                  >
+                    <svg
+                      class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon"
+                      viewBox="0 0 512 512"
+                      aria-hidden="true"
+                      focusable="false"
+                    >
+                      <path d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z" />
+                    </svg>
+                    Notify Me
+                  </button>
+                </div>
+              </div>
+
+              <input type="text" name="email_address_check" value="" class="input--hidden" />
+              <input type="hidden" name="locale" value="en" />
+            </form>
+          </div>
+        </div>
+      </section>
+
       <p class="caption">
         Drumstick-shaped kitchen knives for drummers, music lovers, and home cooks.
       </p>
     </main>
+
+    <script>
+      window.REQUIRED_CODE_ERROR_MESSAGE = 'Please choose a country code';
+      window.LOCALE = 'en';
+      window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE = "Please enter a valid email address.";
+      window.REQUIRED_ERROR_MESSAGE = "Please enter your email address.";
+      window.GENERIC_INVALID_MESSAGE = "Please enter a valid email address.";
+      window.INVALID_NUMBER = "Please enter a valid number.";
+      window.INVALID_DATE = "Please enter a valid date.";
+      window.REQUIRED_MULTISELECT_MESSAGE = 'Please select at least 1 option';
+      window.translation = {
+        common: {
+          selectedList: '{quantity} list selected',
+          selectedLists: '{quantity} lists selected',
+          selectedOption: '{quantity} selected',
+          selectedOptions: '{quantity} selected',
+        }
+      };
+      var AUTOHIDE = Boolean(0);
+    </script>
+    <script defer src="https://sibforms.com/forms/end-form/build/main.js"></script>
   </body>
 </html>
