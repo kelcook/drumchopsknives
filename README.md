@@ -1,6 +1,6 @@
 # Drumchops Knives
 
-Static coming soon page for [drumchopsknives.com](https://drumchopsknives.com).
+Static brand landing page for [drumchopsknives.com](https://drumchopsknives.com), served from GitHub Pages.
 
 ## Local preview
 
@@ -12,4 +12,4 @@ Open `http://127.0.0.1:8765/`.
 
 ## Deploy
 
-Serve the repository root as a static site (Vercel, Cloudflare Pages, or any static host). The entry file is `index.html`.
+Serve the repository root as a static site. The entry file is `index.html`.
