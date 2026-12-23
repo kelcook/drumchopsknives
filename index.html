@@ -10,38 +10,39 @@
     <!-- End Google Tag Manager -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027</title>
+    <title>Drumchops Knives | Coming Fall 2027</title>
     <meta
       name="description"
-      content="Drumchops Knives makes drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027."
+      content="Do you have the chops? Kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027. Join the launch waitlist."
     />
     <meta
       name="keywords"
-      content="Drumchops Knives, drumstick kitchen knives, drumstick knives, kitchen knives shaped like drumsticks, drumstick-shaped kitchen knives"
+      content="Drumchops Knives, kitchen knives, kitchen knives for drummers, music lovers, home cooks, Fall 2027"
     />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://drumchopsknives.com/" />
 
-    <meta property="og:title" content="Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027" />
+    <meta property="og:title" content="Drumchops Knives | Coming Fall 2027" />
     <meta
       property="og:description"
-      content="Drumchops Knives makes drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027."
+      content="Do you have the chops? Kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027. Join the launch waitlist."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://drumchopsknives.com/" />
     <meta property="og:site_name" content="Drumchops Knives" />
-    <meta property="og:image" content="https://drumchopsknives.com/og-image.png" />
+    <meta property="og:image" content="https://drumchopsknives.com/og-image.png?v=2" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Drumchops Knives logo" />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Drumchops Knives | Drumstick Kitchen Knives - Coming Fall 2027" />
+    <meta name="twitter:title" content="Drumchops Knives | Coming Fall 2027" />
     <meta
       name="twitter:description"
-      content="Drumchops Knives makes drumstick-shaped kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027."
+      content="Do you have the chops? Kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027. Join the launch waitlist."
     />
-    <meta name="twitter:image" content="https://drumchopsknives.com/og-image.png" />
+    <meta name="twitter:image" content="https://drumchopsknives.com/og-image.png?v=2" />
+    <meta name="twitter:image:alt" content="Drumchops Knives logo" />
 
     <meta name="theme-color" content="#141414" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
@@ -70,7 +71,7 @@
             "name": "Drumchops Knives",
             "url": "https://drumchopsknives.com/",
             "logo": "https://drumchopsknives.com/assets/drumchops-logo-transparent-for-dark.svg",
-            "description": "Drumstick-shaped kitchen knives for drummers, music lovers, and home cooks.",
+            "description": "Kitchen knives for drummers, music lovers, and home cooks. Coming fall 2027.",
             "sameAs": [
               "https://www.instagram.com/drumchopsknives/",
               "https://www.tiktok.com/@drumchopsknives",
@@ -85,7 +86,7 @@
             "@id": "https://drumchopsknives.com/#website",
             "name": "Drumchops Knives",
             "url": "https://drumchopsknives.com/",
-            "description": "Official site for Drumchops Knives, drumstick-shaped kitchen knives launching fall 2027.",
+            "description": "Official site for Drumchops Knives, a kitchen knife brand for drummers, music lovers, and home cooks launching fall 2027.",
             "publisher": {
               "@id": "https://drumchopsknives.com/#organization"
             },
@@ -108,7 +109,6 @@
         --surface: #1a1a1a;
         --bar-border: rgba(247, 243, 236, 0.18);
         --bar-border-focus: rgba(212, 163, 115, 0.55);
-        --ease: cubic-bezier(0.22, 1, 0.36, 1);
         --stack-section-gap: 2.2rem;
       }
 
@@ -177,7 +177,6 @@
         /* Crop transparent SVG footer so section gaps match visually */
         aspect-ratio: 2705 / 742;
         overflow: hidden;
-        animation: rise 900ms var(--ease) both;
       }
 
       .stack__logo img {
@@ -204,7 +203,6 @@
         letter-spacing: 0.02em;
         text-transform: uppercase;
         color: var(--white);
-        animation: rise 900ms var(--ease) 80ms both;
       }
 
       .stack__meta {
@@ -215,14 +213,12 @@
         letter-spacing: 0.16em;
         text-transform: uppercase;
         color: var(--text-muted);
-        animation: rise 900ms var(--ease) 140ms both;
       }
 
       .signup {
         width: 100%;
         max-width: 28rem;
         text-align: left;
-        animation: rise 900ms var(--ease) 200ms both;
       }
 
       .signup__error {
@@ -384,7 +380,6 @@
         border-radius: 0.5rem;
         background: var(--surface);
         text-align: center;
-        animation: rise 500ms var(--ease) both;
       }
 
       .status-card.is-visible {
@@ -425,7 +420,6 @@
         justify-content: center;
         align-items: center;
         gap: 0.75rem 1rem;
-        animation: rise 900ms var(--ease) 260ms both;
       }
 
       .socials {
@@ -544,17 +538,6 @@
         }
       }
 
-      @keyframes rise {
-        from {
-          opacity: 0;
-          transform: translateY(0.8rem);
-        }
-        to {
-          opacity: 1;
-          transform: translateY(0);
-        }
-      }
-
       @keyframes spin {
         to {
           transform: rotate(360deg);
@@ -591,15 +574,6 @@
       @media (prefers-reduced-motion: reduce) {
         html {
           scroll-behavior: auto;
-        }
-
-        .stack__logo,
-        .stack__title,
-        .stack__meta,
-        .signup,
-        .stack__actions,
-        .status-card {
-          animation: none;
         }
 
         .progress-indicator__icon {
