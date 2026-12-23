@@ -310,8 +310,8 @@
       }
 
       .hero__logo {
-        width: min(100%, 22rem);
-        margin: 0 auto 2rem;
+        width: min(100%, 28rem);
+        margin: 0 auto 2.25rem;
         animation: rise 900ms var(--ease) both;
       }
 
@@ -533,7 +533,7 @@
       }
 
       .about {
-        padding: clamp(4rem, 10vw, 6.5rem) 1.25rem;
+        padding: clamp(3.5rem, 9vw, 5.5rem) 1.25rem;
         background:
           linear-gradient(180deg, rgba(230, 201, 168, 0.28), transparent 40%),
           var(--warm-cream);
@@ -546,37 +546,19 @@
         text-align: center;
       }
 
-      .about__eyebrow {
-        margin-bottom: 0.85rem;
-        font-size: 0.72rem;
-        font-weight: 700;
-        letter-spacing: 0.2em;
-        text-transform: uppercase;
-        color: var(--crimson);
-      }
-
       .about__title {
         font-family: "Barlow Condensed", sans-serif;
         font-weight: 800;
-        font-size: clamp(2.2rem, 6vw, 3.2rem);
+        font-size: clamp(2.4rem, 6.5vw, 3.4rem);
         line-height: 1.05;
         letter-spacing: 0.02em;
         text-transform: uppercase;
         color: var(--jet-black);
       }
 
-      .about__copy {
-        margin: 1.1rem auto 0;
-        max-width: 34rem;
-        font-size: clamp(1rem, 2.2vw, 1.1rem);
-        font-weight: 400;
-        line-height: 1.65;
-        color: var(--text-on-light-muted);
-      }
-
       .about__meta {
         display: inline-block;
-        margin-top: 1.6rem;
+        margin-top: 1.35rem;
         font-family: "Barlow Condensed", sans-serif;
         font-weight: 700;
         font-size: 1rem;
@@ -636,11 +618,6 @@
       .socials__sep {
         color: rgba(247, 243, 236, 0.28);
         user-select: none;
-      }
-
-      .site-footer__note {
-        font-size: 0.75rem;
-        color: var(--text-soft);
       }
 
       @keyframes rise {
@@ -711,8 +688,8 @@
         }
 
         .hero__logo {
-          width: min(100%, 17.5rem);
-          margin-bottom: 1.75rem;
+          width: min(100%, 18.5rem);
+          margin-bottom: 1.85rem;
         }
       }
 
@@ -788,10 +765,10 @@
           <h1 id="hero-heading" class="sr-only">Drumchops Knives</h1>
           <div class="hero__logo">
             <img
-              src="/assets/drumchops-logo-transparent-for-dark.svg"
+              src="/assets/drumchops-lettering-transparent-for-dark.svg"
               alt="Drumchops Knives"
-              width="718"
-              height="546"
+              width="834"
+              height="241"
               fetchpriority="high"
             />
           </div>
@@ -907,12 +884,7 @@
 
       <section class="about" id="about" aria-labelledby="about-heading">
         <div class="about__inner">
-          <p class="about__eyebrow">The brand</p>
           <h2 id="about-heading" class="about__title">Do you have the chops?</h2>
-          <p class="about__copy">
-            Drumchops Knives builds real, chef-grade everyday kitchen knives for people who love cooking and music.
-            Drumstick kitchen knives made to perform at the board, every day.
-          </p>
           <p class="about__meta">Coming Fall 2027</p>
         </div>
       </section>
@@ -933,7 +905,6 @@
           <span class="socials__sep" aria-hidden="true">·</span>
           <a href="https://www.tiktok.com/@drumchopsknives" target="_blank" rel="noopener noreferrer">TikTok</a>
         </nav>
-        <p class="site-footer__note">Drumstick-shaped kitchen knives. Built for the kitchen.</p>
       </div>
     </footer>
 
