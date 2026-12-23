@@ -160,9 +160,8 @@
         top: 0;
         z-index: 40;
         height: var(--header-h);
-        background: rgba(20, 20, 20, 0.92);
+        background: var(--stage-black);
         border-bottom: 1px solid rgba(247, 243, 236, 0.08);
-        backdrop-filter: blur(10px);
       }
 
       .site-header__inner {
@@ -277,34 +276,14 @@
       }
 
       .hero {
-        position: relative;
         min-height: calc(100dvh - var(--header-h));
         display: grid;
         place-items: center;
         padding: clamp(2rem, 6vw, 4rem) 1.25rem clamp(3rem, 8vw, 5rem);
-        overflow: hidden;
-        background:
-          radial-gradient(
-            ellipse 80% 60% at 50% 38%,
-            rgba(212, 163, 115, 0.08) 0%,
-            rgba(200, 35, 44, 0.04) 36%,
-            transparent 70%
-          ),
-          linear-gradient(180deg, var(--stage-black) 0%, var(--jet-black) 100%);
-      }
-
-      .hero__glow {
-        position: absolute;
-        inset: 18% 20% auto;
-        height: 42%;
-        background: radial-gradient(circle, rgba(200, 35, 44, 0.12), transparent 68%);
-        pointer-events: none;
-        animation: pulse-glow 4.8s var(--ease) infinite alternate;
+        background: var(--stage-black);
       }
 
       .hero__content {
-        position: relative;
-        z-index: 1;
         width: min(100%, 34rem);
         text-align: center;
       }
@@ -534,9 +513,7 @@
 
       .about {
         padding: clamp(3.5rem, 9vw, 5.5rem) 1.25rem;
-        background:
-          linear-gradient(180deg, rgba(230, 201, 168, 0.28), transparent 40%),
-          var(--warm-cream);
+        background: var(--warm-cream);
         color: var(--text-on-light);
       }
 
@@ -631,17 +608,6 @@
         }
       }
 
-      @keyframes pulse-glow {
-        from {
-          opacity: 0.55;
-          transform: scale(0.96);
-        }
-        to {
-          opacity: 1;
-          transform: scale(1.04);
-        }
-      }
-
       @keyframes spin {
         to {
           transform: rotate(360deg);
@@ -700,8 +666,7 @@
 
         .hero__logo,
         .signup,
-        .status-card,
-        .hero__glow {
+        .status-card {
           animation: none;
         }
 
@@ -760,7 +725,6 @@
 
     <main>
       <section class="hero" id="home" aria-labelledby="hero-heading">
-        <div class="hero__glow" aria-hidden="true"></div>
         <div class="hero__content">
           <h1 id="hero-heading" class="sr-only">Drumchops Knives</h1>
           <div class="hero__logo">
