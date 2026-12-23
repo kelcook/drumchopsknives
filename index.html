@@ -109,6 +109,7 @@
         --bar-border: rgba(247, 243, 236, 0.18);
         --bar-border-focus: rgba(212, 163, 115, 0.55);
         --ease: cubic-bezier(0.22, 1, 0.36, 1);
+        --stack-section-gap: 2.2rem;
       }
 
       *,
@@ -173,14 +174,32 @@
 
       .stack__logo {
         width: min(100%, 26rem);
+        /* Crop transparent SVG footer so section gaps match visually */
+        aspect-ratio: 2705 / 742;
+        overflow: hidden;
         animation: rise 900ms var(--ease) both;
       }
 
+      .stack__logo img {
+        width: 100%;
+      }
+
+      .stack__intro,
+      .signup,
+      .stack__actions {
+        margin-top: var(--stack-section-gap);
+      }
+
+      .stack__intro {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+
       .stack__title {
-        margin-top: 1.75rem;
         font-family: "Barlow Condensed", sans-serif;
         font-weight: 800;
-        font-size: clamp(2.2rem, 6vw, 3.1rem);
+        font-size: clamp(1.7rem, 4.4vw, 2.25rem);
         line-height: 1.05;
         letter-spacing: 0.02em;
         text-transform: uppercase;
@@ -202,7 +221,6 @@
       .signup {
         width: 100%;
         max-width: 28rem;
-        margin-top: 1.85rem;
         text-align: left;
         animation: rise 900ms var(--ease) 200ms both;
       }
@@ -407,7 +425,6 @@
         justify-content: center;
         align-items: center;
         gap: 0.75rem 1rem;
-        margin-top: 1.85rem;
         animation: rise 900ms var(--ease) 260ms both;
       }
 
@@ -545,6 +562,10 @@
       }
 
       @media (max-width: 720px) {
+        :root {
+          --stack-section-gap: 1.85rem;
+        }
+
         .stack {
           width: min(100% - 2rem, 34rem);
           padding-top: max(1.5rem, env(safe-area-inset-top, 0px));
@@ -553,14 +574,6 @@
 
         .stack__logo {
           width: min(100%, 18.5rem);
-        }
-
-        .stack__title {
-          margin-top: 1.5rem;
-        }
-
-        .signup {
-          margin-top: 1.55rem;
         }
 
         .signup__bar {
@@ -572,10 +585,6 @@
         .sib-form-block__button {
           width: 100%;
           height: 3.1rem;
-        }
-
-        .stack__actions {
-          margin-top: 1.55rem;
         }
       }
 
@@ -621,8 +630,10 @@
         />
       </div>
 
-      <h2 id="about-heading" class="stack__title">Do you have the chops?</h2>
-      <p class="stack__meta">Coming Fall 2027</p>
+      <div class="stack__intro">
+        <h2 id="about-heading" class="stack__title">Do you have the chops?</h2>
+        <p class="stack__meta">Coming Fall 2027</p>
+      </div>
 
       <section class="signup" id="waitlist" aria-label="Launch notification signup">
         <div id="waitlist-form-panel">
